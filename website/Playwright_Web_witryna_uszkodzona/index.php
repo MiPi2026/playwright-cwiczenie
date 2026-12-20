@@ -9,7 +9,7 @@ require __DIR__ . '/includes/header.php';
         <h1>Testuj. Sprawdzaj.<br><span>Znajduj błędy.</span></h1>
         <p class="lead">Witaj w WebTest Lab — miejscu, w którym poznasz automatyzację testów przeglądarkowych na przykładzie działającej aplikacji internetowej.</p>
         <div class="actions">
-            <a class="button primary" href="contact.php">Rozpocznij testowanie <span aria-hidden="true">→</span></a>
+            <a class="button primary" href="login.php">Rozpocznij testowanie <span aria-hidden="true">→</span></a>
             <a class="button secondary" href="register.php">Utwórz konto</a>
         </div>
     </div>
